@@ -1,0 +1,6 @@
+[
+  { "name": "1-cover.jpg", "query": "?scene=cover" },
+  { "name": "2-map.jpg", "query": "?scene=map" },
+  { "name": "3-quest.jpg", "query": "?scene=quest" },
+  { "name": "4-sail.jpg", "query": "?scene=sail" }
+]
