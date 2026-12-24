@@ -184,11 +184,11 @@ export function drawHud(ctx, state, W, H, time, mapCanvas) {
     text(ctx, `◆ ${dist} m — follow the gold route`, 40, H - 28, 15.5, GOLD, "left", true);
   }
   // satchel, bottom-right
-  if (!state.dialogue) panel(ctx, W - 356, H - 108, 336, 88);
+  if (!state.dialogue) { panel(ctx, W - 356, H - 108, 336, 88);
   text(ctx, "SATCHEL", W - 336, H - 80, 14, GOLD, "left", true);
   const inv = state.inventory;
   text(ctx, `◆ Sunshards ${state.shards}/3    ● Coins ${inv.coin}`, W - 336, H - 52, 17.5, "#f7ecd2");
-  text(ctx, `✿ Herbs ${inv.herb}   ⬢ Crystals ${inv.crystal}   ❀ Glass flowers ${inv.glassflower}`, W - 336, H - 28, 15.5, "#f7ecd2");
+  text(ctx, `✿ Herbs ${inv.herb}   ⬢ Crystals ${inv.crystal}   ❀ Glass flowers ${inv.glassflower}`, W - 336, H - 28, 15.5, "#f7ecd2"); }
   // context prompt
   if (state.prompt) {
     ctx.font = "bold 19px Georgia, serif";
